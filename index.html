@@ -285,6 +285,11 @@
   .vc-news{grid-column:span 7}
   .vc-book{grid-column:span 7}
   .vc-creator{grid-column:span 5;background:linear-gradient(160deg,var(--surface),var(--ink-2))}
+  .hero-accolade{display:inline-flex;align-items:center;gap:10px;margin:0 0 20px;font-size:13px;font-weight:600;color:var(--gold-bright);border:1px solid var(--gold-deep);border-radius:50px;padding:9px 18px;background:rgba(203,169,104,.08);transition:.3s var(--ease)}
+  .hero-accolade:hover{background:rgba(203,169,104,.16);transform:translateY(-2px)}
+  .hero-accolade svg{width:16px;height:16px;flex-shrink:0}
+  .hero-accolade b{color:var(--ivory);font-weight:700}
+  .hero-accolade .ha-new{width:6px;height:6px;border-radius:50%;background:var(--gold-bright);box-shadow:0 0 0 0 rgba(232,206,150,.6);animation:ping 2.4s infinite;flex-shrink:0}
   .availability{display:inline-flex;align-items:stretch;gap:22px;margin:8px 0 32px;border:1px solid var(--line);border-radius:16px;padding:15px 24px;background:rgba(255,255,255,.02);flex-wrap:wrap}
   .av-item{display:flex;align-items:center;gap:13px}
   .av-ic{color:var(--gold-bright);flex-shrink:0}
@@ -629,6 +634,10 @@
       <b>$100M+ portfolio</b> spanning AMER, EMEA and APAC. I industrialised <b>agentic AI</b> into a portfolio
       of in-house platforms and re-engineered how delivery itself runs against live KPIs, not decks.
     </p>
+    <a href="#research" class="hero-accolade">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1 2.7 2.5 6 2.5s6-1.5 6-2.5v-5"/></svg>
+      <span class="ha-new"></span> <span>IEEE research paper <b>accepted</b> &middot; publishing 2026</span>
+    </a>
     <div class="availability">
       <div class="av-item">
         <span class="av-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
